@@ -37,6 +37,11 @@ Protein physicochemical characteristics can be calculated using Python's built-i
     *   [Benchmark](https://github.com/LiLabTsinghua/GotEnzymes2) 
     *   [External Dataset](https://github.com/zchwang/CataPro)
 
-The article has not been officially accepted yet, and the code is being gradually organized.
+
+
+
+Cite Ours paper：
+X. Yang, S. Jiang, Y. Wang, J. Gong, MVKcat-ET: Tree-Based Learning for Enzyme Turnover Number Prediction via Multi-View Representation, IEEE Transactions on Computational Biology and Bioinformatics, 2027.
+
 If you have any questions, please contact me directly.
  
