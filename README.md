@@ -43,7 +43,16 @@ Protein physicochemical characteristics can be calculated using Python's built-i
 Cite Ours paper：
 
 ```
-X. Yang, S. Jiang, Y. Wang, J. Gong, MVKcat-ET: Tree-Based Learning for Enzyme Turnover Number Prediction via Multi-View Representation, IEEE Transactions on Computational Biology and Bioinformatics, 2027.
+@ARTICLE{11843993,
+  author={Yang, Xiongyan and Jiang, Shouyong and Wang, Yong and Gong, Jinsong},
+  journal={IEEE Transactions on Computational Biology and Bioinformatics}, 
+  title={MVKcat-ET: Tree-Based Learning for Enzyme Turnover Number Prediction via Multi-View Representation}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-12},
+  keywords={Enzymes;Modeling;Trees (botanical);Vegetation;Sequences;Sequential analysis;Substrates;Measurement;Proteins;Point cloud compression;Enzyme catalysis;protein language model;extra tree;activity cliff},
+  doi={10.1109/TCBBIO.2026.3763131}}
 ```
 
 If you have any questions, please contact me directly.
